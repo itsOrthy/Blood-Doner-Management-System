@@ -2,7 +2,7 @@
 using namespace std;
 
 
-/// 1. ARRAY: Blood Group Validation
+/// 1. ARRAY Blood Group Validation
 const int GROUP_COUNT = 8;
 string bloodGroups[GROUP_COUNT] =
 {

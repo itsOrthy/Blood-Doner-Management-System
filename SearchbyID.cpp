@@ -52,9 +52,8 @@ int getIntInput(string prompt)
     }
 }
 
-// ==========================================
+
 // 2. SINGLY LINKED LIST: Donor Records
-// ==========================================
 class Node
 {
 public:
