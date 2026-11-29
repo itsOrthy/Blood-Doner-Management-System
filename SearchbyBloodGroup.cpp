@@ -159,7 +159,7 @@ void displayDonors(Node* head)
     cout << "----------------------------------------------------------------------\n";
 }
 
-/// Search donor by ID
+///Case:3. Search donor by ID
 void searchDonor(Node* head)
 {
     if (head == NULL)
@@ -189,7 +189,7 @@ void searchDonor(Node* head)
     cout << "Donor not found!\n";
 }
 
-/// Search available donors by blood group
+/// Case:4 . Search available donors by blood group
 void searchByBloodGroup(Node* head)
 {
     string bg;
