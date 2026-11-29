@@ -2,7 +2,7 @@
 using namespace std;
 
 
-/// 1. ARRAY: Blood Group Validation
+///ARRAY: Blood Group Validation
 const int GROUP_COUNT = 8;
 string bloodGroups[GROUP_COUNT] =
 {
@@ -53,7 +53,7 @@ int getIntInput(string prompt)
 }
 
 
-/// (2.) SINGLY LINKED LIST: Donor Records
+///SINGLY LINKED LIST: Donor Records
 
 class Node
 {
@@ -76,7 +76,8 @@ public:
     }
 };
 
-///Insert a new donor at the end of the Singly Linked List
+
+///Case:1 .(Insert a new donor at the end of the Singly Linked List)
 void insertDonor(Node*& head)
 {
     int id = getIntInput("Enter Donor ID: ");
@@ -129,7 +130,9 @@ void insertDonor(Node*& head)
     cout << "[Success] Donor registered successfully!\n";
 }
 
-///2.Display all donors in a formatted table
+
+///Case: 2.(Display all donors in a formatted table)
+
 void displayDonors(Node* head)
 {
     if (head == NULL)
@@ -159,7 +162,10 @@ void displayDonors(Node* head)
     cout << "----------------------------------------------------------------------\n";
 }
 
-///Case:3. Search donor by ID
+
+
+///Case:3. ( Search donor by ID )
+
 void searchDonor(Node* head)
 {
     if (head == NULL)
@@ -189,7 +195,10 @@ void searchDonor(Node* head)
     cout << "Donor not found!\n";
 }
 
-/// Case:4 . Search available donors by blood group
+
+
+/// Case:4 . (Search available donors by blood group)
+
 void searchByBloodGroup(Node* head)
 {
     string bg;
