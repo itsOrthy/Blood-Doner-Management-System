@@ -205,11 +205,10 @@ int main()
         cout << " 4. Search Donor by Blood Group \n";
         cout << " 5. Update Donor Status/Phone   \n";
         cout << " 6. Delete Donor                \n";
-        cout << " 7. Sort Donors by ID           \n";
-        cout << " 8. Add Blood Request           \n";
-        cout << " 9. Process Next Blood Request \n";
-        cout << "10. Display Pending Requests    \n";
-        cout << "11. View Completed Donations    \n";
+        cout << " 7. Add Blood Request           \n";
+        cout << " 8. Process Next Blood Request \n";
+        cout << " 9. Display Pending Requests    \n";
+        cout << " 10. View Completed Donations    \n";
         cout << " 0. Exit\n";
         cout << "--------------------------------------------\n";
 
